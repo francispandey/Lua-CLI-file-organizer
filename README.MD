@@ -10,7 +10,7 @@ luarocks install luafilesystem
 Usage
 sh
 # Preview only (nothing is moved)
-lua organizer.lua /path/to/folder
+lua clitool.lua /path/to/folder
 
 # Actually move the files
 lua organizer.lua /path/to/folder --apply
